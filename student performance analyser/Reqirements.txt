@@ -1,0 +1,14 @@
+PROJECT TITLE:- student performance analyser 
+Objective:-To analyse student academic performanc using Python and MYSQL.
+Key Features:
+1- Add student,subject and marks.
+2- Calculate average and assign grades.
+3-Find topper and weak students.
+4-Performance prediction.
+5-Data visualisation usind charts.
+6-Menu-driven interface.
+Tech stack used:-
+Python|MySQL|mysql-connector-Python
+Matplotlib|NumPy|scikit-learn
+This project helped me integrate Python with MySQL for CRUD operations, data analysis, visualisation using Matplotlib,and basic model prediction.
+
